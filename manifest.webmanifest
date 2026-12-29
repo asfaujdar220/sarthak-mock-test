@@ -1,0 +1,10 @@
+{
+  "name": "SARTHAK MOCK TEST",
+  "short_name": "SARTHAK TEST",
+  "description": "आपकी सफलता की सार्थक तैयारी।",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#102c50",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
